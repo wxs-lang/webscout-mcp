@@ -1,0 +1,262 @@
+{
+  "timestamp": 1796540952.4096906,
+  "datetime": "2026-12-06 07:09:12",
+  "search": {
+    "count": 50,
+    "success_count": 20,
+    "failure_count": 30,
+    "success_rate": 40.0,
+    "p50_latency_ms": 268.6,
+    "p95_latency_ms": 773.0,
+    "avg_latency_ms": 341.9,
+    "error_types": {
+      "All search backends failed — bing: no results parsed from Bing HTML, duckduckgo: no results parsed f": 5,
+      "All search backends failed — bing: no results parsed from Bing HTML": 5,
+      "All 2 providers failed": 10,
+      "Search failed for 'fastapi tutorial': All 2 providers failed\nassert False\n +  where False = SearchRe": 1,
+      "Search failed for 'latest technology news': All 2 providers failed\nassert False\n +  where False = Se": 1,
+      "Search failed for 'open source ai tools': All 2 providers failed\nassert False\n +  where False = Sear": 1,
+      "Search failed for 'fastapi github repository': All 2 providers failed\nassert False\n +  where False =": 1,
+      "Search failed for 'FastAPI 快速入门': All 2 providers failed\nassert False\n +  where False = SearchRespon": 1,
+      "Search failed for '最新科技新闻': All 2 providers failed\nassert False\n +  where False = SearchResponse(que": 1,
+      "Search failed for '人工智能发展趋势': All 2 providers failed\nassert False\n +  where False = SearchResponse(q": 1,
+      "Search failed for '开源软件推荐': All 2 providers failed\nassert False\n +  where False = SearchResponse(que": 1,
+      "Search failed for '职业资格考试用书': All 2 providers failed\nassert False\n +  where False = SearchResponse(q": 1,
+      "Search failed for '考研数学复习资料': All 2 providers failed\nassert False\n +  where False = SearchResponse(q": 1
+    },
+    "providers": {
+      "bing": 20
+    }
+  },
+  "fetch": {
+    "count": 10,
+    "success_count": 10,
+    "failure_count": 0,
+    "success_rate": 100.0,
+    "p50_latency_ms": 1085.3,
+    "p95_latency_ms": 2868.3,
+    "avg_latency_ms": 1177.9,
+    "error_types": {},
+    "providers": {
+      "WebScout Fetcher (status=200)": 10
+    }
+  },
+  "fallback": {
+    "count": 2,
+    "success_count": 2,
+    "failure_count": 0,
+    "success_rate": 100.0,
+    "p50_latency_ms": 264.9,
+    "p95_latency_ms": 264.9,
+    "avg_latency_ms": 255.6,
+    "error_types": {},
+    "providers": {
+      "all": 2
+    }
+  },
+  "ddg_fallback_detail": {
+    "attempts": 2,
+    "successes": 2,
+    "failures": 0,
+    "success_rate": 100.0,
+    "p50_latency_ms": 264.9,
+    "p95_latency_ms": 264.9,
+    "avg_latency_ms": 255.6,
+    "error_types": {}
+  },
+  "search_by_category": {
+    "english_technical": {
+      "count": 11,
+      "success_count": 8,
+      "failure_count": 3,
+      "success_rate": 72.7,
+      "p50_latency_ms": 302.0,
+      "p95_latency_ms": 912.6,
+      "avg_latency_ms": 417.7,
+      "error_types": {
+        "All search backends failed — bing: no results parsed from Bing HTML, duckduckgo: no results parsed f": 1,
+        "All 2 providers failed": 1,
+        "Search failed for 'fastapi tutorial': All 2 providers failed\nassert False\n +  where False = SearchRe": 1
+      },
+      "providers": {
+        "bing": 8
+      }
+    },
+    "english_news": {
+      "count": 8,
+      "success_count": 2,
+      "failure_count": 6,
+      "success_rate": 25.0,
+      "p50_latency_ms": 510.7,
+      "p95_latency_ms": 773.1,
+      "avg_latency_ms": 508.6,
+      "error_types": {
+        "All search backends failed — bing: no results parsed from Bing HTML, duckduckgo: no results parsed f": 2,
+        "All 2 providers failed": 2,
+        "Search failed for 'latest technology news': All 2 providers failed\nassert False\n +  where False = Se": 1,
+        "Search failed for 'open source ai tools': All 2 providers failed\nassert False\n +  where False = Sear": 1
+      },
+      "providers": {
+        "bing": 2
+      }
+    },
+    "english_github": {
+      "count": 5,
+      "success_count": 2,
+      "failure_count": 3,
+      "success_rate": 40.0,
+      "p50_latency_ms": 477.7,
+      "p95_latency_ms": 497.6,
+      "avg_latency_ms": 398.8,
+      "error_types": {
+        "All search backends failed — bing: no results parsed from Bing HTML, duckduckgo: no results parsed f": 1,
+        "All 2 providers failed": 1,
+        "Search failed for 'fastapi github repository': All 2 providers failed\nassert False\n +  where False =": 1
+      },
+      "providers": {
+        "bing": 2
+      }
+    },
+    "chinese_technical": {
+      "count": 11,
+      "success_count": 8,
+      "failure_count": 3,
+      "success_rate": 72.7,
+      "p50_latency_ms": 257.8,
+      "p95_latency_ms": 463.4,
+      "avg_latency_ms": 276.0,
+      "error_types": {
+        "All search backends failed — bing: no results parsed from Bing HTML, duckduckgo: no results parsed f": 1,
+        "All 2 providers failed": 1,
+        "Search failed for 'FastAPI 快速入门': All 2 providers failed\nassert False\n +  where False = SearchRespon": 1
+      },
+      "providers": {
+        "bing": 8
+      }
+    },
+    "chinese_news": {
+      "count": 9,
+      "success_count": 0,
+      "failure_count": 9,
+      "success_rate": 0.0,
+      "p50_latency_ms": 227.9,
+      "p95_latency_ms": 251.2,
+      "avg_latency_ms": 230.1,
+      "error_types": {
+        "All search backends failed — bing: no results parsed from Bing HTML": 3,
+        "All 2 providers failed": 3,
+        "Search failed for '最新科技新闻': All 2 providers failed\nassert False\n +  where False = SearchResponse(que": 1,
+        "Search failed for '人工智能发展趋势': All 2 providers failed\nassert False\n +  where False = SearchResponse(q": 1,
+        "Search failed for '开源软件推荐': All 2 providers failed\nassert False\n +  where False = SearchResponse(que": 1
+      },
+      "providers": {}
+    },
+    "chinese_general": {
+      "count": 6,
+      "success_count": 0,
+      "failure_count": 6,
+      "success_rate": 0.0,
+      "p50_latency_ms": 228.7,
+      "p95_latency_ms": 235.3,
+      "avg_latency_ms": 221.4,
+      "error_types": {
+        "All search backends failed — bing: no results parsed from Bing HTML": 2,
+        "All 2 providers failed": 2,
+        "Search failed for '职业资格考试用书': All 2 providers failed\nassert False\n +  where False = SearchResponse(q": 1,
+        "Search failed for '考研数学复习资料': All 2 providers failed\nassert False\n +  where False = SearchResponse(q": 1
+      },
+      "providers": {}
+    }
+  },
+  "fetch_by_category": {
+    "technical_docs": {
+      "count": 5,
+      "success_count": 5,
+      "failure_count": 0,
+      "success_rate": 100.0,
+      "p50_latency_ms": 1007.0,
+      "p95_latency_ms": 1444.6,
+      "avg_latency_ms": 843.8,
+      "error_types": {},
+      "providers": {
+        "WebScout Fetcher (status=200)": 5
+      }
+    },
+    "news_sites": {
+      "count": 2,
+      "success_count": 2,
+      "failure_count": 0,
+      "success_rate": 100.0,
+      "p50_latency_ms": 858.0,
+      "p95_latency_ms": 858.0,
+      "avg_latency_ms": 716.1,
+      "error_types": {},
+      "providers": {
+        "WebScout Fetcher (status=200)": 2
+      }
+    },
+    "github_repo": {
+      "count": 1,
+      "success_count": 1,
+      "failure_count": 0,
+      "success_rate": 100.0,
+      "p50_latency_ms": 1412.3,
+      "p95_latency_ms": 1412.3,
+      "avg_latency_ms": 1412.3,
+      "error_types": {},
+      "providers": {
+        "WebScout Fetcher (status=200)": 1
+      }
+    },
+    "redirect": {
+      "count": 1,
+      "success_count": 1,
+      "failure_count": 0,
+      "success_rate": 100.0,
+      "p50_latency_ms": 2868.3,
+      "p95_latency_ms": 2868.3,
+      "avg_latency_ms": 2868.3,
+      "error_types": {},
+      "providers": {
+        "WebScout Fetcher (status=200)": 1
+      }
+    },
+    "js_heavy": {
+      "count": 1,
+      "success_count": 1,
+      "failure_count": 0,
+      "success_rate": 100.0,
+      "p50_latency_ms": 1846.8,
+      "p95_latency_ms": 1846.8,
+      "avg_latency_ms": 1846.8,
+      "error_types": {},
+      "providers": {
+        "WebScout Fetcher (status=200)": 1
+      }
+    }
+  },
+  "content_quality": {
+    "fetches": 11,
+    "usable": 10,
+    "thin": 0,
+    "empty": 1,
+    "usable_rate": 0.9091,
+    "thin_rate": 0.0,
+    "empty_rate": 0.0909,
+    "truncated_by_output_limit": 7,
+    "truncation_rate": 0.6364,
+    "thin_threshold_chars": 200,
+    "chars_returned_total": 42575,
+    "chars_omitted_total": 359488,
+    "returned_p50": 5000,
+    "returned_p95": 5000,
+    "samples": 11,
+    "by_status": {
+      "success": 10,
+      "failed": 1
+    },
+    "by_backend": {
+      "fetcher": 11
+    }
+  }
+}
