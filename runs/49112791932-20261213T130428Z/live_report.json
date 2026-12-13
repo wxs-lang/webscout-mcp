@@ -1,0 +1,227 @@
+{
+  "timestamp": 1797167030.422206,
+  "datetime": "2026-12-13 13:03:50",
+  "search": {
+    "count": 40,
+    "success_count": 39,
+    "failure_count": 1,
+    "success_rate": 97.5,
+    "p50_latency_ms": 167.8,
+    "p95_latency_ms": 280.3,
+    "avg_latency_ms": 176.8,
+    "error_types": {
+      "All search backends failed — bing: no results parsed from Bing HTML, duckduckgo: no results parsed f": 1
+    },
+    "providers": {
+      "bing": 39
+    }
+  },
+  "fetch": {
+    "count": 10,
+    "success_count": 10,
+    "failure_count": 0,
+    "success_rate": 100.0,
+    "p50_latency_ms": 243.6,
+    "p95_latency_ms": 3734.8,
+    "avg_latency_ms": 663.3,
+    "error_types": {},
+    "providers": {
+      "WebScout Fetcher (status=200)": 10
+    }
+  },
+  "fallback": {
+    "count": 2,
+    "success_count": 2,
+    "failure_count": 0,
+    "success_rate": 100.0,
+    "p50_latency_ms": 128.5,
+    "p95_latency_ms": 128.5,
+    "avg_latency_ms": 115.4,
+    "error_types": {},
+    "providers": {
+      "all": 2
+    }
+  },
+  "ddg_fallback_detail": {
+    "attempts": 2,
+    "successes": 2,
+    "failures": 0,
+    "success_rate": 100.0,
+    "p50_latency_ms": 128.5,
+    "p95_latency_ms": 128.5,
+    "avg_latency_ms": 115.4,
+    "error_types": {}
+  },
+  "search_by_category": {
+    "english_technical": {
+      "count": 10,
+      "success_count": 10,
+      "failure_count": 0,
+      "success_rate": 100.0,
+      "p50_latency_ms": 176.5,
+      "p95_latency_ms": 280.3,
+      "avg_latency_ms": 190.2,
+      "error_types": {},
+      "providers": {
+        "bing": 10
+      }
+    },
+    "english_news": {
+      "count": 6,
+      "success_count": 6,
+      "failure_count": 0,
+      "success_rate": 100.0,
+      "p50_latency_ms": 192.7,
+      "p95_latency_ms": 291.8,
+      "avg_latency_ms": 189.0,
+      "error_types": {},
+      "providers": {
+        "bing": 6
+      }
+    },
+    "english_github": {
+      "count": 4,
+      "success_count": 4,
+      "failure_count": 0,
+      "success_rate": 100.0,
+      "p50_latency_ms": 184.2,
+      "p95_latency_ms": 250.0,
+      "avg_latency_ms": 179.3,
+      "error_types": {},
+      "providers": {
+        "bing": 4
+      }
+    },
+    "chinese_technical": {
+      "count": 10,
+      "success_count": 10,
+      "failure_count": 0,
+      "success_rate": 100.0,
+      "p50_latency_ms": 169.5,
+      "p95_latency_ms": 216.9,
+      "avg_latency_ms": 169.5,
+      "error_types": {},
+      "providers": {
+        "bing": 10
+      }
+    },
+    "chinese_news": {
+      "count": 6,
+      "success_count": 5,
+      "failure_count": 1,
+      "success_rate": 83.3,
+      "p50_latency_ms": 155.6,
+      "p95_latency_ms": 235.4,
+      "avg_latency_ms": 172.8,
+      "error_types": {
+        "All search backends failed — bing: no results parsed from Bing HTML, duckduckgo: no results parsed f": 1
+      },
+      "providers": {
+        "bing": 5
+      }
+    },
+    "chinese_general": {
+      "count": 4,
+      "success_count": 4,
+      "failure_count": 0,
+      "success_rate": 100.0,
+      "p50_latency_ms": 150.9,
+      "p95_latency_ms": 168.1,
+      "avg_latency_ms": 146.6,
+      "error_types": {},
+      "providers": {
+        "bing": 4
+      }
+    }
+  },
+  "fetch_by_category": {
+    "technical_docs": {
+      "count": 5,
+      "success_count": 5,
+      "failure_count": 0,
+      "success_rate": 100.0,
+      "p50_latency_ms": 224.0,
+      "p95_latency_ms": 3734.8,
+      "avg_latency_ms": 1000.0,
+      "error_types": {},
+      "providers": {
+        "WebScout Fetcher (status=200)": 5
+      }
+    },
+    "news_sites": {
+      "count": 2,
+      "success_count": 2,
+      "failure_count": 0,
+      "success_rate": 100.0,
+      "p50_latency_ms": 117.5,
+      "p95_latency_ms": 117.5,
+      "avg_latency_ms": 97.3,
+      "error_types": {},
+      "providers": {
+        "WebScout Fetcher (status=200)": 2
+      }
+    },
+    "github_repo": {
+      "count": 1,
+      "success_count": 1,
+      "failure_count": 0,
+      "success_rate": 100.0,
+      "p50_latency_ms": 647.7,
+      "p95_latency_ms": 647.7,
+      "avg_latency_ms": 647.7,
+      "error_types": {},
+      "providers": {
+        "WebScout Fetcher (status=200)": 1
+      }
+    },
+    "redirect": {
+      "count": 1,
+      "success_count": 1,
+      "failure_count": 0,
+      "success_rate": 100.0,
+      "p50_latency_ms": 243.6,
+      "p95_latency_ms": 243.6,
+      "avg_latency_ms": 243.6,
+      "error_types": {},
+      "providers": {
+        "WebScout Fetcher (status=200)": 1
+      }
+    },
+    "js_heavy": {
+      "count": 1,
+      "success_count": 1,
+      "failure_count": 0,
+      "success_rate": 100.0,
+      "p50_latency_ms": 547.1,
+      "p95_latency_ms": 547.1,
+      "avg_latency_ms": 547.1,
+      "error_types": {},
+      "providers": {
+        "WebScout Fetcher (status=200)": 1
+      }
+    }
+  },
+  "content_quality": {
+    "fetches": 10,
+    "usable": 10,
+    "thin": 0,
+    "empty": 0,
+    "usable_rate": 1.0,
+    "thin_rate": 0.0,
+    "empty_rate": 0.0,
+    "truncated_by_output_limit": 7,
+    "truncation_rate": 0.7,
+    "thin_threshold_chars": 200,
+    "chars_returned_total": 42572,
+    "chars_omitted_total": 360140,
+    "returned_p50": 5000,
+    "returned_p95": 5000,
+    "samples": 10,
+    "by_status": {
+      "success": 10
+    },
+    "by_backend": {
+      "fetcher": 10
+    }
+  }
+}
